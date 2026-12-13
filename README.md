@@ -1,8 +1,5 @@
-# ❤️ CardioCare – Cardiovascular Risk Assessment System
+#  CardioCare – Cardiovascular Risk Assessment System
 
-### AI-Based Heart Disease Risk Assessment Using Bayesian Networks
-
-\<p align="center">   \<a href="[https://cardiocare-bayesian-risk-assessment-cprewtdbvz2pfqwuwouqpd.streamlit.app/](https://cardiocare-bayesian-risk-assessment-cprewtdbvz2pfqwuwouqpd.streamlit.app/)">     \<strong>🚀 Live Demo – Try CardioCare\</strong>   \</a> \</p>
 
 ## 📌 Project Overview
 
